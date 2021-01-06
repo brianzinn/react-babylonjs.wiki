@@ -6,6 +6,6 @@
 
 > v2.2.0 (2020-04-04) - Added support for `react-spring` [demo](https://brianzinn.github.io/react-babylonjs/?path=/story/integrations--react-spring)
 
-> v2.2+ ([Changelog](../CHANGELOG.md))
+> v2.2+ ([Changelog](../blob/master/CHANGELOG.md))
 
 > v3.0.0 (2020-01-??) - Lots of pending work on v3-proper branch and a beta @next.
